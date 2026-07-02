@@ -1,0 +1,16 @@
+# NetBeans build
+build/
+dist/
+
+# Logs
+*.log
+
+# Java
+*.class
+
+# NetBeans cache
+nbproject/private/
+
+# OS
+.DS_Store
+Thumbs.db
